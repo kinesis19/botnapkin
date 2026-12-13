@@ -1,0 +1,5 @@
+# Windows 에서도 줄바꿈을 LF 로 유지해 프로젝트 파일이 불필요하게 바뀌지 않게 합니다
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.botnapkin binary
